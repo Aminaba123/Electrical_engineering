@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=an4W_FCx97c&list=PLROjU11IhFtwQ2XSh_0dv68KvKScun
 
 https://www.youtube.com/@PLCSKILLS/videos
 
+https://www.udemy.com/course/electrical-equipment-maintenance-testing-troubleshooting/?couponCode=PMNVD2025
 
 
 ## Udemy
