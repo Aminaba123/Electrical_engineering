@@ -6,7 +6,39 @@ I keep adding new materical.
 
 # Plant technician to controls and instrumentation: North American workbook
 
-Dec 24, 2026 · @Amin
+## YouTube 
+
+https://www.youtube.com/watch?v=an4W_FCx97c&list=PLROjU11IhFtwQ2XSh_0dv68KvKScun3GC
+
+https://www.youtube.com/@PLCSKILLS/videos
+
+
+
+## Udemy
+
+https://www.udemy.com/course/complete-plc-programming/
+
+https://www.udemy.com/course/complete-plant-design-with-plc-hmi-and-field-devices/?couponCode=PMNVD2025
+
+https://www.udemy.com/course/industrial-electrical-automation-1-hardwired-logic/?couponCode=PMNVD2025
+
+https://www.udemy.com/course/ladder-logic-plc-programming-for-beginners/
+
+https://www.udemy.com/course/mastering-industrial-instrumentation-and-process-control/?couponCode=PMNVD2025
+
+Below is the roadmap from Claude
+
+https://ibiblio.org/kuphaldt/socratic/sinst/index.html
+
+https://openoregon.pressbooks.pub/motorcontrols/part/lesson-5/
+
+https://docs.factoryio.com/tutorials/allen-bradley/sample-micrologix/
+
+https://nkgowda13.github.io/portfolio/DetailedProjects/Sorting/box_sorting.html
+
+https://plcprogramming.io/blog
+
+https://www.udemy.com/course/plc-programming-from-scratch/?couponCode=PMNVD2025
 
 ## Four levels from technician to controls
 
